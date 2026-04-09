@@ -19,7 +19,23 @@
       "name": "spell-unnecessary",
       "title": "Spell Unnecessary",
       "description": "Copy the word \"unnecessary\" to clipboard.",
-      "mode": "no-view"
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "casingStyle",
+          "type": "dropdown",
+          "title": "Casing Style",
+          "description": "Choose the casing style for 'unnecessary'",
+          "required": true,
+          "default": "random",
+          "data": [
+            { "title": "Random", "value": "random" },
+            { "title": "Camel Case", "value": "camelCase" },
+            { "title": "Snake Case", "value": "snakeCase" },
+            { "title": "Kebab Case", "value": "kebabCase" }
+          ]
+        }
+      ]
     }
   ],
   "dependencies": {
